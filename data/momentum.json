@@ -1,52 +1,52 @@
 [
   {
     "name": "BTC",
-    "price": 49216,
-    "change": -3.19504
+    "price": 49503,
+    "change": -2.71544
   },
   {
     "name": "ETH",
-    "price": 1590.12,
-    "change": -3.13408
+    "price": 1614.01,
+    "change": -1.16134
   },
   {
     "name": "USDT",
-    "price": 0.999072,
-    "change": -0.00953
+    "price": 0.99903,
+    "change": -0.00534
   },
   {
     "name": "USDC",
-    "price": 0.999737,
-    "change": 0.01364
+    "price": 0.999666,
+    "change": 0.00268
   },
   {
     "name": "BNB",
-    "price": 462.63,
-    "change": -1.84204
+    "price": 463.45,
+    "change": -2.04605
   },
   {
     "name": "XRP",
-    "price": 0.740246,
-    "change": -3.60914
+    "price": 0.747511,
+    "change": -1.49038
   },
   {
     "name": "SOL",
-    "price": 59.91,
-    "change": -2.1344
+    "price": 60.69,
+    "change": 0.02661
   },
   {
     "name": "FIGR_HELOC",
     "price": 1.04,
-    "change": 1.25145
+    "change": 1.24659
   },
   {
     "name": "TRX",
-    "price": 0.286065,
-    "change": -0.29372
+    "price": 0.286743,
+    "change": 0.26414
   },
   {
     "name": "ZEC",
-    "price": 990.09,
-    "change": -0.95819
+    "price": 1027.64,
+    "change": -1.86968
   }
 ]
